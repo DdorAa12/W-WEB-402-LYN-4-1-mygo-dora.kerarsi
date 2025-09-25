@@ -1,0 +1,156 @@
+
+
+body {
+    background-color: #3b0127;
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#container {
+    width: 80vw;
+    height: 80vh;
+    border-radius: 3em;
+    padding: 2em;
+    display: flex;
+    gap: 2em;
+    margin: auto;
+
+    .row1 {
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 2em;
+
+
+        .col1 {
+            flex: 2;
+            border-radius: 1em;
+            // background: red;
+
+        }
+
+        .col2 {
+            background-color: rgb(255, 255, 255);
+            flex: 1;
+            border-radius: 1em;
+
+        }
+    }
+
+    .row2 {
+        background-color: #ffffff;
+        border-radius: 1em;
+        flex: 1;
+    }
+
+}
+
+%form {
+    background-color: #ccc;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin-top: 20px;
+
+    h1 {
+        color: #e0e9e9;
+        text-shadow:
+            0 0 5px #e9eeee,
+            0 0 40px #fff3ff;
+        font-size: 3rem;
+        margin-bottom: 20px;
+    }
+
+    form {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    input[type="text"] {
+        width: 300px;
+        height: 40px;
+        padding: 0;
+        margin-bottom: 10px;
+        border: none;
+        background-color: transparent;
+        outline: none;
+        border-bottom: 1px solid #e0e9e9;
+        font-size: 50px;
+        color: #ffffff;
+    }
+
+    button {
+        width: 300px;
+        padding: 10px;
+        margin-bottom: 10px;
+        border: 1px solid;
+        border-radius: 5px;
+        font-size: 16px;
+        box-sizing: border-box;
+
+        &:hover {
+            background-color: rgb(70, 1, 107);
+            color: white;
+        }
+    }
+
+}
+
+#authForm {
+    @extend %form
+}
+
+
+#rooms {
+    @extend %form;
+
+    height: 12vh;
+
+}
+
+
+#chat {
+    @extend %form;
+
+    height: 100%;
+}
+
+.chanel-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.chanel {
+    background-color: white;
+
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.msg {
+    background-color: white;
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 6px
+}
+
+#leave-btn {
+    width: 300px;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+
+}
